@@ -3,6 +3,7 @@ layout: post
 title: "Maurer rose"
 tags: sketch
 img: ../assets/images/sketch-maurer-rose-00.png
+hidden: true
 ---
 
 - Tools: Python
