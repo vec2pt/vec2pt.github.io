@@ -7,7 +7,6 @@ img: ../assets/images/sch-osc.png
 
 - Project stage: Prototype
 - Tools: KiCad
-- Vimeo: [Vimeo](https://vimeo.com/{{ site.vimeo_username }})
 - Photos by: [Iza Rzechuła](https://www.iza.rzechula.pl/)
 - Inspirations:
     - [Hex Oscillator using 40106](https://andreassiagian.wordpress.com/2013/03/10/hex-oscillator-using-40106-tutorial/)

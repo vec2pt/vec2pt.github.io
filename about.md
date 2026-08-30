@@ -21,7 +21,6 @@ Warsaw. Poland.
 
 {% comment %}
 - GitHub: [{{ site.github_username }}](https://github.com/{{ site.github_username }})
-- Vimeo: [{{ site.vimeo_username }}](https://vimeo.com/{{ site.vimeo_username }})
 {% endcomment %}
 
 

@@ -15,7 +15,6 @@ hidden: true
 - Investor: AAA
 - Tools: Dynamo, Python + Revit API
 - Source code: [https://github.com/vec2pt/py-sketches](https://github.com/vec2pt/py-sketches)
-- Vimeo: [Vimeo](https://vimeo.com/{{ site.vimeo_username }})
 - Photos by: [Iza Rzechuła](https://www.iza.rzechula.pl/)
 - Links:
     - link 1

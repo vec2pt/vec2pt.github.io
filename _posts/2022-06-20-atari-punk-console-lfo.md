@@ -7,7 +7,6 @@ img: ../assets/images/apc-lfo.png
 
 - Project stage: Prototype
 - Tools: KiCad
-- Vimeo: [Vimeo](https://vimeo.com/{{ site.vimeo_username }})
 - Photos by: [Iza Rzechuła](https://www.iza.rzechula.pl/)
 - Links:
     - [Wikipedia - Stepped-tone generator](https://en.wikipedia.org/wiki/Forrest_Mims#Stepped-tone_generator_(Atari_Punk_Console))
