@@ -15,13 +15,15 @@ Open to creative collaboration and cooperation.
 
 <a href="mailto:{{ site.email }}">{{ site.email }}</a>
 
-Warsaw. Poland.
+Poland.
+
+**License**: The source code of this website is licensed under the [MIT](https://github.com/vec2pt/vec2pt.github.io/blob/main/LICENSE), but the content of this website is licensed under the [BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/).
 
 ---
 
 {% comment %}
-- GitHub: [{{ site.github_username }}](https://github.com/{{ site.github_username }})
+- [GitHub](https://github.com/{{ site.github_username }})
+- [Codeberg](https://codeberg.org/vec2pt)
 {% endcomment %}
-
 
 {%- include footer.html -%}
