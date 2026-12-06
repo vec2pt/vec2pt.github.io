@@ -3,12 +3,17 @@ layout: post
 title: "Image Glitcher"
 tags: sketch
 img: ../assets/images/image-glitcher.png
+hidden: true
 ---
 
 - Tools: Python
 - Source code: [https://github.com/vec2pt/py-sketches](https://github.com/vec2pt/py-sketches)
 - Inspirations:
     - [ImageGlitcher](https://www.airtightinteractive.com/demos/js/imageglitcher/)
+
+
+**NOTE**: This is an old version of "Image Giltcher." Check out my new image processing library - [pillow-zbiór]({% post_url 2026-12-06-pillow-zbior %}).
+
 
 \* Images used to test the code taken from the USC-SIPI Image Database.
 
