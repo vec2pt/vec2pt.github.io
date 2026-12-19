@@ -10,33 +10,14 @@ img: https://github.com/vec2pt/rhino-minesweeper/raw/master/img/rhino-minesweepe
 - Source code: [https://github.com/vec2pt/rhino-minesweeper](https://github.com/vec2pt/rhino-minesweeper)
 
 
-Minesweeper game for [Rhino 3D](https://www.rhino3d.com).
+Implementation of Minesweeper for [Rhino 3D](https://www.rhino3d.com). This script uses Python 3, so Rhino 8 is required.
 
 
-### Installation
+### Usage
 
-1. Drop script files to the directory:
+There are several ways to run a Python script in Rhino. You can find more information here: [Using PythonScript Scripts](https://www.rhino3d.com/docs/guides/scripts-plugins/how-to-use/#using-pythonscript-scripts) / [Running a Python script in Rhino](https://developer.rhino3d.com/guides/rhinopython/python-running-scripts/).
 
-    for macOS:
-    ```
-    /Users/HOME/Library/Application Support/McNeel/Rhinoceros/6.0/Scripts
-    ```
-    for Windows:
-
-    ```
-    C:\Users\UserName\AppData\Roaming\McNeel\Rhinoceros\6.0\scripts
-    ```
-
-2. Run script via command:
-    ```
-    ! _-RunPythonScript ScriptName
-    ```
 
 ### Screenshots
 
 ![rhino-minesweeper1.gif](https://github.com/vec2pt/rhino-minesweeper/raw/master/img/rhino-minesweeper1.gif)
-
-
-### License
-
-Distributed under the MIT License.
